@@ -23,7 +23,7 @@ event-registration-api/
 Python **3.11 və ya daha yeni** versiya lazımdır.
 
 ```bash
-git clone https://github.com/<username>/event-registration-api.git
+git clone https://github.com/QismetEhedov50/event-registration-api.git
 cd event-registration-api
 
 python -m venv .venv
